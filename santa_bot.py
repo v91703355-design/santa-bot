@@ -11,8 +11,8 @@ from telegram.ext import (
     ContextTypes,
 )
 
-# ==================== НАСТРОЙКИ ====================
-TOKEN = "9131635760:AAECMuYg8T8HmSC9QBdsjEClYzUEDSxm0T0"                    # Токен от BotFather
+# ==================== 
+TOKEN = "9131635760:AAGkT8It_V699TmHEk9oObDAWn29i4adl-0# Токен от BotFather"
 BOT_USERNAME = "SecretSanta202508754Bot"      # Username бота без @
 # ===================================================
 
