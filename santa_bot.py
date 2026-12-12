@@ -12,7 +12,7 @@ from telegram.ext import (
 )
 
 # ==================== 
-TOKEN = "9131635760:AAGkT8It_V699TmHEk9oObDAWn29i4adl-0"
+TOKEN = "9131635760:AAFl-prd07VCZzM9WNMQvtpINuTPnJmjPtQ"
 BOT_USERNAME = "SecretSanta202508754Bot"      # Username бота без @
 # ===================================================
 
